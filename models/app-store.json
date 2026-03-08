@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "title": "Skyrim",
+      "genre": "Open-World RPG",
+      "platform": "PC, Xbox, PlayStation",
+      "image": "/images/Skyrim.jpg",
+      "description": "The Elder Scrolls V: Skyrim is the most recent addition to the Elder Scrolls series. Save Skryim in this vast open world RPG as you, the Dragonborn, slay dragons and find out what or who is bringing these monsters back to Tamriel once again."
+    },
+    {
+      "id": "2",
+      "title": "Fallout",
+      "genre": "Post-Apocalyptic RPG",
+      "platform": "PC, Xbox, PlayStation",
+      "image": "/images/Fallout.jpeg",
+      "description": "A series of games dating back to the 90s. It quickly became a fan favourite RPG and soon adapted into an award winning TV series. Navagate a post nuclear wasteland, meeting its survivors and fighting against what's left living."
+    },
+    {
+      "id": "3",
+      "title": "Half-Life",
+      "genre": "Sci-Fi FPS",
+      "platform": "PC",
+      "image": "/images/Halflife.jpeg",
+      "description": "One of the most loved story in gaming history, Half-Life follows Gordon Freeman, a scientist from a failed experimental facility, as he battles against a race of dimension hopping aliens that enslaved our planet."
+    },
+    {
+      "id": "4",
+      "title": "Overwatch",
+      "genre": "Team-Based Shooter",
+      "platform": "PC, Xbox, PlayStation, Switch",
+      "image": "/images/Overwatch.jpg",
+      "description": "Overwatch, in its many rebrandings, has always stuck around in the FPS scene, staking its place as one of the most popular Esports titles out there. Choose a hero and fight in this 6v6 shooter."
+    }
+  ]
+}

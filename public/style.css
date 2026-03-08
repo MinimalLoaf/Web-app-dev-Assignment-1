@@ -1,0 +1,150 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #141426, #353458, #7f7fb6);
+  color: #fff5e9;
+}
+
+.ui.menu {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 15px 25px !important;
+}
+
+.ui.menu .item,
+.ui.menu .header.item a {
+  color: #f6c6c6 !important;
+  font-weight: 600;
+}
+
+.ui.menu .item.active {
+  background:#f6c6c633!important;
+  border-radius: 8px;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #f6c6c6;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #f6c6c6;
+  color: #141426;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid #fff5e9;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px #f6c6c666;
+}
+
+.button.small {
+  padding: 8px 18px;
+  font-size: 0.95rem;
+}
+
+
+.home-container {
+  text-align: center;
+  padding: 140px 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.home-subtitle {
+  font-size: 1.2rem;
+  color: #fff5e9;
+  background: #7f7fb640;
+  padding: 10px 18px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 35px;
+}
+
+.dashboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background:#35345866;
+  border-radius: 18px;
+  padding: 20px;
+  border: 2px solid#f6c6c64d;
+  box-shadow: 0 4px 12px #14142666;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px #14142699;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: #f6c6c6;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.card p {
+  color: #fff5e9;
+  margin-bottom: 15px;
+}
+
+.details-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.details-card {
+  background: #35345866;
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  text-align:center;
+  border: 2px solid#35345866;
+  box-shadow: 0 6px 15px #14142680;
+}
+.details-card p {
+  color: #fff5e9;
+  font-size: 1.1rem;
+  margin: 12px 0;
+}
+
+.details-image {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+/*CHANGE THE BUoton COLOUR THING

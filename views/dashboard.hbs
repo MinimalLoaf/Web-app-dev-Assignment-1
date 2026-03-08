@@ -1,0 +1,17 @@
+{{> menu}}
+
+<section class="dashboard-container">
+  <h1 class="title">My Favourite Games (That I recommend at the moment)</h1>
+  <p>Glad you were so intereted :)</p>
+
+  <div class="grid">
+    {{#each items}}
+      <div class="card">
+        <img src="{{image}}" alt="{{title}}">
+        <h2>{{title}}</h2>
+        <p>{{genre}}</p>
+        <a href="/item/{{id}}" class="button small">View Details</a>
+      </div>
+    {{/each}}
+  </div>
+</section>
